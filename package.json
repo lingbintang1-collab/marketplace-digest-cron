@@ -1,0 +1,15 @@
+{
+  "name": "marketplace-digest-cron",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types src/digest_service.test.ts",
+    "start": "node --experimental-strip-types src/digest_service.ts"
+  },
+  "dependencies": { "zod": "^3.23.0" },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
